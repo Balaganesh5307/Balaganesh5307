@@ -64,7 +64,7 @@
   <a href="https://www.hackerrank.com/profile/kit28_24ada024">
     <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" />
   </a>
-  <a href="https://codeforces.com/profile/balaganesh_53">
+  <a href="https://codeforces.com/profile/balaganesh53">
     <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
   </a>
 </p>
