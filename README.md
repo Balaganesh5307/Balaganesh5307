@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Balaganesh5307/Balaganesh5307/main/banner.png" />
-</p>
-
 <h1 align="center">👋 Hi, I'm Balaganesh</h1>
 <h3 align="center">B.Tech AI & DS Student | Full Stack Developer | ML Beginner</h3>
 
